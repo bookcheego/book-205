@@ -1,0 +1,49 @@
+---
+title: 새 책 제목
+subtitle: 부제목을 입력하세요
+author: 저자명
+publisher: 출판사명
+documents:
+  front_matter:
+  - file: prologue.md
+    title: 책을 펴내며
+    type: prologue
+  body_matter:
+  - file: chapter_01.md
+    title: 여기는 1장 제목
+    type: chapter
+  - file: chapter_02.md
+    title: 여기는 2장 제목
+    type: chapter
+  - file: chapter_03.md
+    title: 여기는 3장 제목
+    type: chapter
+  - file: chapter_04.md
+    title: 여기는 4장 제목
+    type: chapter
+  back_matter: []
+last_synced: '2026-01-19T14:34:05+09:00'
+book_cover:
+  has_wing: true
+  documents:
+  - file: book_cover/front_page.md
+    title: Front Cover
+    type: front_page
+  - file: book_cover/back_page.md
+    title: Back Cover
+    type: back_page
+  - file: book_cover/front_wing.md
+    title: 저자소개
+    type: front_wing
+  - file: book_cover/back_wing.md
+    title: Back Wing
+    type: back_wing
+  images: {}
+  metadata:
+    author_bio: |-
+      []홍길동홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에.
+      홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에.
+      홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에. 홍길동에 관한 내용은 여기에.
+    previous_books_info: |-
+      []내가 살아 가는 법이책은 홍길동의 첫번째 소설로 30만부 판매된 인기 소설 입니다. 이책은 홍길동의 첫번째 소설로 30만부 판매된 인기 소설 입니다. 이책은 홍길동의 첫번째 소설로 30만부 판매된 인기 소설 입니다. 저자의 섬세한 문체와 깊이 있는 인물 묘사가 돋보이는 작품입니다.
+      []우리가 살아 가는 법이책은 홍길동의 두번째 소설로 40만부 판매된 베스트셀러 입니다. 전작의 명성을 이어받아 더욱 깊이 있는 이야기를 풀어냅니다. 독자들의 뜨거운 호응을 받으며 여러 문학상을 수상했습니다.
